@@ -23,7 +23,7 @@ A simple Python script to generate a short-lived OAuth 2.0 access token for Fire
 3. Click the gear icon next to "Project Overview" and select **Project settings**.
 4. Go to the **Service accounts** tab.
 5. Click **Generate new private key** and confirm to download the JSON file.
-6. Save this file in your project directory (e.g., `empay-8711c-firebase-adminsdk-xxxx.json`).
+6. Save this file in your project directory (e.g., `orgname-projectname-firebase-adminsdk-xxxx.json`).
 
 ---
 
